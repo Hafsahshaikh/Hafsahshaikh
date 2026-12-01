@@ -2,12 +2,14 @@
 
 ### AI/ML | Python | Machine Learning | Deep Learning | Generative AI
 
-I develop hands-on projects that apply machine learning and deep-learning concepts to practical problems. My work explores predictive modeling, neural networks, generative AI, and multilingual speech generation.
+AI/ML | Python | Deep Learning | Generative AI
+I'm an M.Tech Computer Science student with a B.Tech in Artificial Intelligence, focused on building practical AI/ML applications and exploring modern deep-learning techniques. My projects include machine learning, neural networks, generative AI, and multilingual speech generation.
 
-- 🎓 **Education:** M.Tech in Computer Science (expected 2028); B.Tech in Artificial Intelligence
-- 🧠 **Training:** AI/ML Training Program — IHUB DATA, IIIT Hyderabad
-- 🔭 **Areas of interest:** Machine Learning, Deep Learning, NLP, and Generative AI
-- 💻 **Technologies:** Python, TensorFlow, PyTorch, Scikit-learn, and Hugging Face
+🎓 Education: M.Tech in CSE & B.Tech in AI
+🧠 Training: AI/ML Trainee @ IHUB DATA, IIIT Hyderabad
+🔭 Interests: Machine Learning, Deep Learning, Generative AI, NLP, and AI-powered applications
+💻 Core tools: Python, TensorFlow, PyTorch, Scikit-learn, and Hugging Face
+
 
 ---
 
