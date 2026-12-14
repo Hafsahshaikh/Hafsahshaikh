@@ -1,5 +1,5 @@
 
-<table border="0">
+<table width="100" border="0">
 <tr>
 <td width="65%" valign="middle">
 
@@ -18,7 +18,7 @@ Exploring Artificial Intelligence, Machine Learning, Deep Learning and Generativ
 </td>
 <td width="35%" align="right" valign="middle">
 
-<img src="./Coding_Cat_fitted_headphones.gif" width="190" alt="Coding Cat">
+<img src="./Coding_Cat_fitted_headphones.gif" width="220" alt="Coding Cat">
 
 </td>
 </tr>
