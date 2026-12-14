@@ -1,7 +1,8 @@
 
 <img src="Coding_Cat_fitted_headphones.gif" align="right" width="28%" >
 
-### Hey, I'm Hafsah 👋
+<img src="./greeting.gif" alt="hey, i'm Hafsah." />
+
 ### Building with AI, Machine Learning & Python
 Exploring Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.
 
