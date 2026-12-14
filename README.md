@@ -1,12 +1,8 @@
 
-<table width="100%" border="0">
-<tr>
-<td width="65%" valign="middle">
+<img src="Coding_Cat_fitted_headphones.gif" align="right" width="28%" >
 
-# Hi, I'm Hafsah 👋
-
+### Hey, I'm Hafsah 👋
 ### Building with AI, Machine Learning & Python
-
 Exploring Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.
 
 - Building practical AI/ML projects
@@ -15,18 +11,7 @@ Exploring Artificial Intelligence, Machine Learning, Deep Learning and Generativ
 - 🎓 **Currently pursuing:** M.Tech in Computer Science
 - 🧠 **Training:** AI/ML Trainee @ IHUB DATA, IIIT Hyderabad
 
-</td>
-<td width="35%" align="right" valign="middle">
-
-<img src="./Coding_Cat_fitted_headphones.gif" width="220" alt="Coding Cat">
-
-</td>
-</tr>
-</table>
-
----
-
-## Featured Projects
+### Featured Projects
 
 | Project | What you'll find |
 |---|---|
@@ -34,9 +19,9 @@ Exploring Artificial Intelligence, Machine Learning, Deep Learning and Generativ
 | [Generative AI Projects](https://github.com/Hafsahshaikh/Generative-AI-Projects) | Hands-on exploration of neural networks, CNNs, RNNs, transformers, LLMs, RAG, AI agents, and generative AI tools. |
 | [IIITH AI/ML Projects & Labs](https://github.com/Hafsahshaikh/AIML_Projects_and_Labs-IHub-Data-IIITH) | Machine-learning and deep-learning exercises completed as part of the IHUB DATA, IIIT Hyderabad training program. |
 
----
 
-## Technical Skills
+
+### Technical Skills
 
 - **Programming:** Python, SQL
 - **Machine Learning:** Supervised and unsupervised learning, KNN, PCA, regression, feature selection, model evaluation
@@ -45,9 +30,9 @@ Exploring Artificial Intelligence, Machine Learning, Deep Learning and Generativ
 - **Frameworks & Libraries:** TensorFlow, PyTorch, Scikit-learn, NumPy, Pandas, Matplotlib
 - **Tools:** Jupyter Notebook, Google Colab, Git, GitHub, MySQL
 
----
 
-## Current Focus
+
+### Current Focus
 
 - Strengthening practical skills through end-to-end machine-learning and deep-learning projects.
 - Exploring transformer-based models and generative AI applications.
@@ -55,8 +40,8 @@ Exploring Artificial Intelligence, Machine Learning, Deep Learning and Generativ
 
 Interested in entry-level and internship opportunities in AI/ML, Data Science, and Software Development.
 
----
 
-## Explore More
+
+### Explore More
 
 [View all my repositories](https://github.com/Hafsahshaikh?tab=repositories)
