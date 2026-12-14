@@ -1,8 +1,8 @@
-# Hi, I'm Hafsah 👋
-
 <p align="center">
   <img src="./github_coding_cat_avatar.gif" width="180" alt="Coding Cat">
 </p>
+
+# Hi, I'm Hafsah 👋
 
 ### Building with AI, Machine Learning & Python
 
