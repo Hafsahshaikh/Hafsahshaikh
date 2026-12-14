@@ -1,18 +1,28 @@
-<p align="center">
-  <img src="./Coding_Cat_fitted_headphones.gif" width="180" alt="Coding Cat">
-</p>
+
+<table border="0">
+<tr>
+<td width="65%" valign="middle">
 
 # Hi, I'm Hafsah 👋
 
 ### Building with AI, Machine Learning & Python
 
-I work on hands-on projects that explore how machine learning and deep learning can solve practical problems. My work spans predictive modelling, neural networks, generative AI, agentic AI and multilingual speech generation.
+Exploring Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.
 
+- Building practical AI/ML projects
+- Working with Python, TensorFlow, PyTorch, Scikit-learn, Hugging Face
+- Exploring intelligent applications and GenAI
 - 🎓 **Currently pursuing:** M.Tech in Computer Science
 - 🧠 **Training:** AI/ML Trainee @ IHUB DATA, IIIT Hyderabad
-- 🔬 **Exploring:** Machine Learning, Deep Learning, Generative AI, Agentic AI
-- 🛠️ **Working with:** Python, TensorFlow, PyTorch, Scikit-learn, and Hugging Face
 
+</td>
+<td width="35%" align="right" valign="middle">
+
+<img src="./Coding_Cat_fitted_headphones.gif" width="190" alt="Coding Cat">
+
+</td>
+</tr>
+</table>
 
 ---
 
