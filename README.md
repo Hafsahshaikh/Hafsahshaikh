@@ -1,5 +1,9 @@
 # Hi, I'm Hafsah 👋
 
+<p align="center">
+  <img src="./github_coding_cat_avatar.gif" width="180" alt="Coding Cat">
+</p>
+
 ### Building with AI, Machine Learning & Python
 
 I work on hands-on projects that explore how machine learning and deep learning can solve practical problems. My work spans predictive modelling, neural networks, generative AI, agentic AI and multilingual speech generation.
