@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github_coding_cat_avatar.gif" width="180" alt="Coding Cat">
+  <img src="./Coding_Cat_fitted_headphones.gif" width="180" alt="Coding Cat">
 </p>
 
 # Hi, I'm Hafsah 👋
