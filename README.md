@@ -9,8 +9,6 @@ Exploring Artificial Intelligence, Machine Learning, Deep Learning and Generativ
 - Building practical AI/ML projects
 - Working with Python, TensorFlow, PyTorch, Scikit-learn, Hugging Face
 - Exploring intelligent applications and GenAI
-- 🎓 **Currently pursuing:** M.Tech in Computer Science
-- 🧠 **Training:** AI/ML Trainee @ IHUB DATA, IIIT Hyderabad
 
 ### Featured Projects
 
