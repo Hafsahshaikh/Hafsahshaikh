@@ -1,4 +1,4 @@
-<p align="center">
+<p align="left">
   <img src="greeting.gif" alt="hey, i'm Hafsah." />
 </p>
 
